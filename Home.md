@@ -11,4 +11,6 @@ Here we will discuss the standards for the different types of instruments we wil
 - acquisition cards (not sure we can uniformize anything there....)
 - arbitrary waveform generator
 - vector network analyser
+- spectrum analyzer
+- stages 
 - ...
