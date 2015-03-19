@@ -1,0 +1,34 @@
+I propose we all list here the instrument we would like to see interfaced. To make things easier we should specify the kind of communication (Visa, python package, DLL, ...), the fabricant the kind of instrument and if possible a link to the documentation:
+
+- Visa:
+  - Yokogawa:
+     - GS200 : DC current voltage source [doc](https://y-link.yokogawa.com/YL022/) @MatthieuDartiailh
+     - 7651 : DC current voltage source [doc](https://y-link.yokogawa.com/YL022/) @MatthieuDartiailh
+  - Oxford : 
+     - ITC Mercury : multi card instrument with thermometers and heaters @MatthieuDartiailh
+     - IPS 120-10 : Superconducting magnet power supply [doc](http://groups.physics.umn.edu/zudovlab/manuals/cryogenics/IPS12010.pdf) @MatthieuDartiailh
+  - Agilent/Keysight : 
+     - PNA : VNA [doc](http://na.support.keysight.com/pna/help/index.html) @MatthieuDartiailh
+     - 34410A : Multimeter [zipped doc](www.keysight.com/main/redirector.jspx?action=ref&cname=EDITORIAL&ckey=768249&lc=fre&cc=FR&nfr=-536902435.536908384.00) @MatthieuDartiailh
+     - PSA : spectrum analyser (don't remember the exact model) @MatthieuDartiailh
+     - PSG E8257D : Microwave signal generator (supporting the EXG and MXG which are similar would be nice) [doc](http://literature.cdn.keysight.com/litweb/pdf/E8251-90356.pdf) @MatthieuDartiailh
+  - Anritsu:
+     - MG3694 : Microwave signal generator [doc](http://www.anritsu.com/en-US/Downloads/Manuals/Programming-Manual/DWL8231.aspx) @MatthieuDartiailh
+     - VNA also perhaps (I have a potential user but not urgent) @MatthieuDartiailh
+  - Cryomagnetics:
+     - CS4 : Superconducting magnet power supply [doc](http://www.cryomagnetics.com/manuals/CS4-10V%20Manual%20Rev%203.1.pdf) @MatthieuDartiailh
+  - Keithley : 
+    - model 2000 : multimeter [doc](http://www.keithley.com/products/dcac/dmm/broadpurpose/?path=2000/Documents#6) @MatthieuDartiailh
+  - Signal recovery:
+    - SR7265LI : lock-in [doc]() @MatthieuDartiailh
+    - SR7270LI : lock-in [doc]() @MatthieuDartiailh
+  - Stanford:
+    - SR830 : lock-in [doc]() @MatthieuDartiailh
+  -Tektronix:
+    - AWG5014B : arbitrary waveform generator [doc]() @MatthieuDartiailh
+
+- DLL:
+  - Vaunix : 
+    - LMS ... : microwave signal generator [doc]() @MatthieuDartiailh (PyCLibrary compatible)
+  - Alazar : 
+    - Acquisition cards (will add the ref later) [doc]() @MatthieuDartiailh (PyCLibrary compatible)
