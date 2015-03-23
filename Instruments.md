@@ -20,15 +20,16 @@ I propose we all list here the instrument we would like to see interfaced. To ma
   - Keithley : 
     - model 2000 : multimeter [doc](http://www.keithley.com/products/dcac/dmm/broadpurpose/?path=2000/Documents#6) @MatthieuDartiailh
   - Signal recovery:
-    - SR7265LI : lock-in [doc]() @MatthieuDartiailh
-    - SR7270LI : lock-in [doc]() @MatthieuDartiailh
+    - SR7265LI : lock-in [doc](http://www.signalrecovery.com/our-products/lock-in-amplifiers/7265.aspx) @MatthieuDartiailh
+    - SR7270LI : lock-in [doc](http://www.signalrecovery.com/our-products/lock-in-amplifiers/7270.aspx) @MatthieuDartiailh
+    - SR7280LI : lock-in [doc](http://www.signalrecovery.com/our-products/lock-in-amplifiers/7280.aspx) @MatthieuDartiailh
   - Stanford:
-    - SR830 : lock-in [doc]() @MatthieuDartiailh
+    - SR830 : lock-in [doc](http://www.thinksrs.com/products/SR810830.htm) @MatthieuDartiailh
   -Tektronix:
-    - AWG5014B : arbitrary waveform generator [doc]() @MatthieuDartiailh
+    - AWG5014B : arbitrary waveform generator [doc](http://www.tek.com/signal-generator/awg7000-manual/awg5000-and-awg7000-series-0) but we need a login @MatthieuDartiailh
 
 - DLL:
   - Vaunix : 
-    - LMS ... : microwave signal generator [doc]() @MatthieuDartiailh (PyCLibrary compatible)
+    - LMS signal generator : microwave signal generator @MatthieuDartiailh (PyCLibrary compatible)
   - Alazar : 
-    - Acquisition cards (will add the ref later) [doc]() @MatthieuDartiailh (PyCLibrary compatible)
+    - Acquisition cards (will add the ref later) @MatthieuDartiailh (PyCLibrary compatible)
