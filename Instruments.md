@@ -4,6 +4,7 @@ I propose we all list here the instrument we would like to see interfaced. To ma
   - Yokogawa:
      - GS200 : DC current voltage source [doc](https://y-link.yokogawa.com/YL022/) @MatthieuDartiailh
      - 7651 : DC current voltage source [doc](https://y-link.yokogawa.com/YL022/) @MatthieuDartiailh
+     - WT310 : Power Analyser [doc](https://www.yokogawa.com/pdf/provide/E/GW/IM/0000027039/0/IMWT310-17EN.pdf) @phsdv
   - Oxford : 
      - ITC Mercury : multi card instrument with thermometers and heaters @MatthieuDartiailh
      - IPS 120-10 : Superconducting magnet power supply [doc](http://groups.physics.umn.edu/zudovlab/manuals/cryogenics/IPS12010.pdf) @MatthieuDartiailh
@@ -12,6 +13,7 @@ I propose we all list here the instrument we would like to see interfaced. To ma
      - 34410A : Multimeter [zipped doc](www.keysight.com/main/redirector.jspx?action=ref&cname=EDITORIAL&ckey=768249&lc=fre&cc=FR&nfr=-536902435.536908384.00) @MatthieuDartiailh
      - PSA : spectrum analyser (don't remember the exact model) @MatthieuDartiailh
      - PSG E8257D : Microwave signal generator (supporting the EXG and MXG which are similar would be nice) [doc](http://literature.cdn.keysight.com/litweb/pdf/E8251-90356.pdf) @MatthieuDartiailh
+     - InfiniiVision 3000 series: Digital Oscilloscope [doc] (http://www.keysight.com/upload/cmc_upload/All/3000_series_prog_guide.pdf) @phsdv
   - Anritsu:
      - MG3694 : Microwave signal generator [doc](http://www.anritsu.com/en-US/Downloads/Manuals/Programming-Manual/DWL8231.aspx) @MatthieuDartiailh
      - VNA also perhaps (I have a potential user but not urgent) @MatthieuDartiailh
