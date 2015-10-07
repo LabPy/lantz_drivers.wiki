@@ -14,6 +14,7 @@ I propose we all list here the instrument we would like to see interfaced. To ma
      - PSA : spectrum analyser (don't remember the exact model) @MatthieuDartiailh
      - PSG E8257D : Microwave signal generator (supporting the EXG and MXG which are similar would be nice) [doc](http://literature.cdn.keysight.com/litweb/pdf/E8251-90356.pdf) @MatthieuDartiailh
      - InfiniiVision 3000 series: Digital Oscilloscope [doc] (http://www.keysight.com/upload/cmc_upload/All/3000_series_prog_guide.pdf) @phsdv
+     - DC power sources : [E3631A](http://www.keysight.com/en/pd-836433-pn-E3631A/80w-triple-output-power-supply-6v-5a-25v-1a?cc=US&lc=eng), [E3633A](http://www.keysight.com/en/pd-836433-pn-E3631A/80w-triple-output-power-supply-6v-5a-25v-1a?cc=US&lc=eng), [E3649A](http://www.keysight.com/en/pd-836448-pn-E3649A/100w-dual-output-power-supply-two-35v-14a-or-60v-08a?cc=US&lc=eng) @alexforencich
   - Anritsu:
      - MG3694 : Microwave signal generator [doc](http://www.anritsu.com/en-US/Downloads/Manuals/Programming-Manual/DWL8231.aspx) @MatthieuDartiailh
      - VNA also perhaps (I have a potential user but not urgent) @MatthieuDartiailh
